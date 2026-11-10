@@ -9,5 +9,5 @@
     "indent_to_bracket": false,
     "trim_automatic_white_space": false,
     "tab_completion": false,
-    "word_separators": " 	"
+    "word_separators": " \t"
 }
